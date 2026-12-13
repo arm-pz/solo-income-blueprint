@@ -16,6 +16,8 @@ support.
 npx skills add arm-pz/solo-income-blueprint --skill solo-income-blueprint
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/solo-income-blueprint
+
 Or copy the `solo-income-blueprint/` folder into `~/.qoder/skills/` (Qoder) or `~/.claude/skills/`
 (Claude Code), then start a new session. The format is plain `SKILL.md`; Cursor and Codex can load the
 same folder if that agent reads skills from its skills directory.
