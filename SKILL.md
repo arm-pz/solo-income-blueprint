@@ -12,6 +12,7 @@ description: >-
   privacy and legal pages (paper-trail), or running the whole launch end to end,
   from offer to shipped and promoted product (the solo-launcher agent in the
   caffeinity plugin, which runs this skill as its first step).
+version: 1.0.1
 ---
 
 # Solo income blueprint
